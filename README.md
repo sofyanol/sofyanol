@@ -32,6 +32,14 @@
 
 ---
 
+### 📦 Latest & Top Repositories (Auto-Updated)
+
+<!-- AUTO-PROJECTS:START -->
+_Auto-updated daily via GitHub Actions._
+<!-- AUTO-PROJECTS:END -->
+
+---
+
 <div align="center">
   <sub>If you find any of my tools useful, consider giving them a ⭐ — it helps others discover them!</sub>
 </div>
