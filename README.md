@@ -37,9 +37,9 @@
 <!-- AUTO-PROJECTS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :--- | :---: | :---: |
-| **[NativKey](https://github.com/sofyanol/NativKey)** | NativKey — One-shortcut Windows AI translator & distraction-free reader powered by Goog... | `C#` | ⭐ 1 | `2026-12-01` |
+| **[NativKey](https://github.com/sofyanol/NativKey)** | NativKey — One-shortcut Windows AI translator & distraction-free reader powered by Goog... | `C#` | ⭐ 2 | `2026-12-02` |
+| **[TrayMaster](https://github.com/sofyanol/TrayMaster)** | Zero-delay Windows startup optimizer and smart System Tray orchestrator - syncs with Ta... | `C#` | ⭐ 1 | `2026-12-02` |
 | **[PocketServer](https://github.com/sofyanol/PocketServer)** | Turn any spare Android phone into a 24/7 headless Ubuntu Linux home server (Termux + SS... | `Python` | ⭐ 1 | `2026-12-01` |
-| **[TrayMaster](https://github.com/sofyanol/TrayMaster)** | Zero-delay Windows startup optimizer and smart System Tray orchestrator - syncs with Ta... | `C#` | ⭐ 1 | `2026-12-01` |
 | **[oxford-5000-words](https://github.com/sofyanol/oxford-5000-words)** | 🌟 A friendly, offline-first English vocabulary companion with 5,325 Oxford words, nativ... | `HTML` | ⭐ 1 | `2026-11-24` |
 <!-- AUTO-PROJECTS:END -->
 
